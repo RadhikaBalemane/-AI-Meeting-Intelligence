@@ -1,20 +1,11 @@
 import whisper
 
-# Don't load Whisper during app startup.
-model = None
-
-
-def get_model():
-    global model
-    if model is None:
-        model = whisper.load_model("tiny")
-    return model
+# Load Whisper Base model (better accuracy than Tiny)
+model = whisper.load_model("base")
 
 
 def transcribe_audio(audio_path):
-    whisper_model = get_model()
-
-    result = whisper_model.transcribe(audio_path)
+    result = model.transcribe(audio_path)
 
     return {
         "transcript": result["text"],
