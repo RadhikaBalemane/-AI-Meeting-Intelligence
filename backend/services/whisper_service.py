@@ -1,14 +1,9 @@
 import whisper
 
-# Load Whisper Base model once when the server starts.
-model = whisper.load_model("base")
+# Load the smallest Whisper model
+model = whisper.load_model("tiny")
 
-
-def transcribe_audio(audio_path: str):
-    """
-    Transcribe an audio file using Whisper Base model.
-    """
-
+def transcribe_audio(audio_path):
     result = model.transcribe(audio_path)
 
     return {
