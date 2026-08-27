@@ -27,8 +27,9 @@ An AI-powered application that converts meeting recordings into structured insig
 1. Upload a meeting audio file (MP3, WAV, or M4A).
 2. OpenAI Whisper transcribes the audio into text.
 3. Google Gemini analyzes the transcript and generates meeting insights.
-4. The transcript and AI-generated insights are stored in MongoDB Atlas.
-5. Users can search and view previous meetings through the Streamlit dashboard.
+4. gTTS converts the AI-generated summary into an audio response.
+5. The transcript and AI-generated insights are stored in MongoDB Atlas.
+6. Users can search and view previous meetings through the Streamlit dashboard.
 
 ## Learning Outcomes
 
